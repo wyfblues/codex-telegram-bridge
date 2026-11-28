@@ -1,0 +1,4 @@
+interface:
+  display_name: "安装 Codex Telegram Bridge"
+  short_description: "在 Mac 上配对 Telegram，启动并验证 Codex 桥接服务"
+  default_prompt: "用 $setup-codex-telegram-mac 在这台 Mac 上安装并启动 Telegram 桥接。"
