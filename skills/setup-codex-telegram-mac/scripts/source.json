@@ -1,0 +1,16 @@
+{
+  "commit": "e62601d4ba86af669895e1edd501ae7a1d0417fa",
+  "files": {
+    "LICENSE": "9864e9073aee5511d26eb82edd58ec9fe71663a728532f794a1375bc11b16c42",
+    "bridge.py": "dc10ef2bdb8c813b794d031ffc23e4172420a25bb7016ef16c2f2e64ab3be55d",
+    "codex_control.py": "936cc41e0e825926048d61a0a87ac708a93a028163bfe1029929da4572f5be43",
+    "configure_menu.py": "eabf8bb7f3c0df140f9bd3630cf6303d785d5a7d931487a21d7e5dfdbd877b06",
+    "image_delivery.py": "5063e6c056a92eef62959f4a68586b0476f342dc32f72e44d9e80df4ec541529",
+    "image_receive.py": "00317e992c498c645fee314c2d7918efccc84ee29f2972c97923d6025c2e01fa",
+    "image_retention.py": "fbed9ec966ec335308fc8bccb37aa9bd514c835ebf788edca33578d433688575",
+    "mobile_runtime.py": "0fc6b811fdd254739e9e924c854531cbdbadfe177fbd775c68ee407dec660b02",
+    "progress_card.py": "122918c856599d1454c747ff066d765c1f9a929db322018a9dccabb6683f650b",
+    "telegram_controls.py": "0000b7d4c3f8b5af45d0140fa173fb5732f62a089d621e5fa8e648174160e717",
+    "telegram_render.py": "316162e9c4ca24e399ce04dcbded343e05d41f03e56cd151ff6555c3a6087e7a"
+  }
+}

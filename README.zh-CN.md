@@ -107,6 +107,18 @@ export CODEX_THREAD_DB="$HOME/.codex/state_5.sqlite"
 
 ## 配置与启动
 
+### 让 Codex 帮你安装
+
+在 Mac 的 Codex 里打开要接入的项目，然后发这句话：
+
+> 用 $skill-installer 安装 https://github.com/wyfblues/codex-telegram-bridge/tree/main/skills/setup-codex-telegram-mac 里的 Skill，装好后按它的说明帮我为当前项目配置并启动 Telegram 桥接。
+
+[安装 Skill](skills/setup-codex-telegram-mac/) 会检查环境、下载经过校验的版本并准备安装入口。
+按提示在本机终端输入自己的 BotFather Token，再到 Telegram 私聊完成配对。
+配置完成后，桥接服务会随 macOS 登录启动。
+
+### 手动安装
+
 以下流程在终端中运行服务，不安装后台服务。所有命令都在源码目录执行，并使用同一个 Python。
 
 1. **下载源码，进入目录。** 已安装 Git 时运行：

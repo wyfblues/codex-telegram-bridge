@@ -120,7 +120,21 @@ does not prove that a person read the message.
 
 You need macOS, Python 3.9+, and a signed-in local Codex installation. No `pip`
 packages, Telegram `api_id`/`api_hash`, public server, or inbound port are needed.
-This guide runs the bridge in a terminal; it does not install a background service.
+
+### Install with Codex
+
+Open the project you want to use in Codex on your Mac, then send:
+
+> Use $skill-installer to install the skill at https://github.com/wyfblues/codex-telegram-bridge/tree/main/skills/setup-codex-telegram-mac. Then follow that skill to set up the bridge for this project.
+
+The [setup skill](skills/setup-codex-telegram-mac/) checks your environment,
+downloads a verified bridge version, and prepares a local installer. Follow
+its prompts to enter your own BotFather token in Terminal and finish private
+Telegram pairing. Once set up, the bridge starts when you log in to macOS.
+
+### Set up manually
+
+This guide runs the bridge in a terminal without installing a background service.
 
 1. **Download the source and enter its directory.** With Git installed:
 
